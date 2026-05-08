@@ -1,0 +1,12 @@
+<h1>Where People Listen to Podcasts</h1>
+
+<div class="chart-container">
+  <canvas id="myChart"></canvas>
+</div>
+
+<footer>
+  Source:
+  <a href="https://www.edisonresearch.com/the-podcast-consumer-2017/" target="_blank">
+    Edison Research (2017)
+  </a>
+</footer>
